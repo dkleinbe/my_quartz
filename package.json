@@ -13,12 +13,14 @@
   },
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
+    "dev": "npx quartz build --serve --port 3001 --wsPort 3002",
     "docs": "npx quartz build --serve -d docs",
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",
     "test": "tsx --test",
     "profile": "0x -D prof ./quartz/bootstrap-cli.mjs build --concurrency=1",
     "install-plugins": "npx tsx ./quartz/plugins/loader/install-plugins.ts",
+    "install-my-plugin": "npx quartz plugin install my_obsidian-flavored-markdown --latest",
     "prebuild": "npm run install-plugins",
     "changeset": "changeset",
     "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts --no-audit --no-fund"
@@ -127,7 +129,7 @@
     "@quartz-community/types": "^1.3.1",
     "@quartz-community/utils": "^1.3.5",
     "@types/hast": "^3.0.4",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/pretty-time": "^1.1.5",
     "@types/semver": "^7.7.1",
     "@types/source-map-support": "^0.5.10",
