@@ -111,6 +111,18 @@ git config --local user.email alex@email.com
     git commit --amend --reset-author --no-edit
 ```
 
+## Diff
+
+### Exclude a directory from 'git diff'
+
+```bash
+    git diff v5 --  :^dir_to_exclude
+```
+
+
+Ref: [Exclude a directory from 'git diff'](https://stackoverflow.com/questions/4380945/exclude-a-directory-from-git-diff)
+
+
 ## Options de pull
 
 source: [Configurer le pull en mode "rebase" • Comprendre Git](https://comprendre-git.com/fr/config/git-pull-rebase/)

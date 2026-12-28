@@ -69,6 +69,25 @@ Install any directory entries needed for your submenus to `datadir/desktop-direc
 
 > [!note]+ mystuff.menu
 >
->```embed-xml
->PATH: "vault://Systems/Code_files/mystuff.menu" 
+>```xml title="Systems/Code_files/mystuff.menu"
+><!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+> "http://www.freedesktop.org/standards/menu-spec/1.0/menu.dtd">
+>
+><Menu>
+>
+>  <Name>Applications</Name>
+>
+>  <!-- mystuff submenu -->
+>  <Menu>
+>    <Name>0-My Stuff</Name>
+>    <Directory>mystuff.directory</Directory>
+>    <Include>
+>      <And>
+>        <Category>MyStuff</Category>
+>      </And>
+>    </Include>
+>  </Menu> <!-- End mystuff -->
+>
+></Menu> <!-- End Applications -->
+>
 >```

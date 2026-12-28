@@ -73,22 +73,71 @@ cat /proc/net/bonding/bond0
 
 > [!note]+ bond0.nmconnection
 >
->```embed-bash
->PATH: "vault://Systems/Code_files/bond/bond0.nmconnection" 
+>```bash title="Systems/Code_files/bond/bond0.nmconnection"
+>[connection]
+>id=bond0
+>uuid=4a789360-7886-497f-b955-11f0f0f277da
+>type=bond
+>autoconnect-priority=10
+>autoconnect-slaves=1
+>interface-name=bond0
+>timestamp=1720632746
+>
+>[bond]
+>downdelay=2000
+>miimon=1000
+>mode=active-backup
+>primary=enp2s0f1
+>updelay=0
+>
+>[ipv4]
+>method=auto
+>
+>[ipv6]
+>addr-gen-mode=stable-privacy
+>method=auto
+>
+>[proxy]
+>
 >```
 
 
 > [!note]+ Wired connection 1.nmconnection
 >
->```embed-bash
->PATH: "vault://Systems/Code_files/bond/Wired connection 1.nmconnection" 
+>```bash title="Systems/Code_files/bond/Wired connection 1.nmconnection"
+>[connection]
+>id=Wired connection 1
+>uuid=2aabf3ba-5ba8-3e0e-bae5-a366da30b829
+>type=ethernet
+>interface-name=enp2s0f1
+>master=bond0
+>slave-type=bond
+>timestamp=1720633902
+>
+>[ethernet]
+>
 >```
 
 
 > [!note]+ Freebox_SORYP24.nmconnection
 >
->```embed-bash
->PATH: "vault://Systems/Code_files/bond/Freebox_SORYP24.nmconnection" 
+>```bash title="Systems/Code_files/bond/Freebox_SORYP24.nmconnection"
+>[connection]
+>id=Freebox_SORYP24
+>uuid=5e41345d-1b15-4500-80e3-3cfd5fd4a689
+>type=wifi
+>master=bond0
+>slave-type=bond
+>timestamp=1720633903
+>
+>[wifi]
+>mode=infrastructure
+>ssid=Freebox_SORYP24
+>
+>[wifi-security]
+>key-mgmt=wpa-psk
+>psk=XXXXXXXXXXXXXXXXXXXXX
+>
 >```
 
 
