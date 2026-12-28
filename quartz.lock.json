@@ -3,10 +3,16 @@
   "plugins": {
     "@quartz-community/obsidian-plugin-excalidraw": {
       "source": "@quartz-community/obsidian-plugin-excalidraw",
-      "version": "1.2.0",
-      "integrity": "sha512-aE/0HOwraOE4QVNPeNcQtXL/KX+PScafRnLmnFz/JyXK2GlddOp8J8X9Ypd63eUdThhqv+QghGeuC1RwOzuQlw==",
-      "resolved": "https://registry.npmjs.org/@quartz-community/obsidian-plugin-excalidraw/-/obsidian-plugin-excalidraw-1.2.0.tgz",
-      "installedAt": "2026-12-07T15:08:17.784Z"
+      "version": "1.2.1",
+      "integrity": "sha512-zEqEFa5rj94SRFFuCSfcADTNIST4BArUNy6ITeiCifeuG5wRsnwN2pEeoU+mBtYfG/4iHnxyH5R6HB47RzepwQ==",
+      "resolved": "https://registry.npmjs.org/@quartz-community/obsidian-plugin-excalidraw/-/obsidian-plugin-excalidraw-1.2.1.tgz",
+      "installedAt": "2026-12-17T15:45:31.013Z"
+    },
+    "my_obsidian-flavored-markdown": {
+      "source": "github:dkleinbe/my_obsidian-flavored-markdown",
+      "resolved": "https://github.com/dkleinbe/my_obsidian-flavored-markdown.git",
+      "commit": "495fdcc2f6f3b3f45659c4a61c1d7e0746151eb3",
+      "installedAt": "2026-12-28T16:14:42.056Z"
     }
   }
 }
