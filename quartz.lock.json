@@ -9,10 +9,10 @@
       "installedAt": "2026-12-17T15:45:31.013Z"
     },
     "my_obsidian-flavored-markdown": {
-      "source": "../my_obsidian-flavored-markdown",
-      "resolved": "/config/workspace/obsidian/my_obsidian-flavored-markdown",
-      "commit": "local",
-      "installedAt": "2026-12-17T20:07:29.149Z"
+      "source": "github:dkleinbe/my_obsidian-flavored-markdown",
+      "resolved": "https://github.com/dkleinbe/my_obsidian-flavored-markdown.git",
+      "commit": "495fdcc2f6f3b3f45659c4a61c1d7e0746151eb3",
+      "installedAt": "2026-12-28T16:14:42.056Z"
     }
   }
 }

@@ -245,7 +245,7 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
-  - source: ../my_obsidian-flavored-markdown
+  - source: github:dkleinbe/my_obsidian-flavored-markdown
     enabled: true
     options:
       preset: legacy
@@ -263,7 +263,7 @@ plugins:
       enableVideoEmbed: true
       enableCheckbox: false
       enableObsidianUri: true
-      enableSvgAsObject: true
+      enableSvgAsObject: false
       markdownEmbeds: true
       blockWrappers: true
       foldHeadings: false
