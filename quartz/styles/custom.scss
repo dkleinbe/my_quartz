@@ -19,3 +19,12 @@ svg[data-diagram-type] a text {
 svg[data-diagram-type="ACTIVITY"] a text {
   fill: #000000;
 }
+
+blockquote, .transclude
+{
+  border-left: 0px solid var(--secondary);  
+  border-right: 3px solid var(--secondary);
+  margin: 1rem 0; 
+  padding-left: 1rem;
+  transition: border-color .2s;
+}
