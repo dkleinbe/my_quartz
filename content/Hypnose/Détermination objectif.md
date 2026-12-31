@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2025.09.30 17:58
-modified: 2026.04.07 12:53
+modified: 2026.12.29 18:31
 tags:
   - hypnose
 ---
@@ -118,7 +118,8 @@ But :
 > *Qu’est-ce qui vous a amené à vouloir commencer ce travail ? »*
 >   
 > *Qu’est-ce qui vous a donné envie de faire cette séance ? »*  
-> ^do-etat-present
+
+^do-etat-present
 
 > [!warning]  
 >- Etape courte  
@@ -145,7 +146,8 @@ But :
  > *« De quelles ressources disposez-vous pour atteindre cette objectifs, qu'avez-vous déjà mis en oeuvre ? »*  
  > *« Quelles sont les étapes à parcourir ? »*  
  > *« Quel est le premier petit pas à effectuer ? »*  
-  ^do-etat-desire
+
+^do-etat-desire
 
 ## Changements
 
@@ -153,7 +155,8 @@ But :
 > *« Qu’est-ce qui va changer en vous pour atteindre cet objectif ? »*  
 >*« Qu’est-ce qui peut vous aider à atteindre ce nouvel état ? »*  
 >*« De quoi avez-vous besoin pour changer ? »*  
->^do-changements
+
+^do-changements
 
 ## Objectif de la séance
 
@@ -173,7 +176,8 @@ Les étapes sont :
 >*« Si vous commencez à aller vers cet objectif, quel sera le premier changement que vous allez constater autour de vous/en vous ? »*  
 >*« Comment allez-vous vérifier que votre ressenti est différent ? »*  
 >*« Que pourriez-vous faire après cette séance que vous auriez eu du mal à faire avant ? À quel moment pourrez-vous le faire ? »*  
->^do-obj-seance
+
+^do-obj-seance
 
 ## Lier l'objectif à une valeur forte
 
@@ -194,7 +198,7 @@ Créer du sens, de l’émotion et de l’implication en reliant l’objectif à
 >*« En quoi est-ce important pour vous ? »*  
 >*« Quelle est l’intention positive de ce but ? »*  
 >*« Quelle est votre motivation ? »*   
->*« Qu’est-ce que cela va vous permettre ? »*
+>*« Qu’est-ce que cela va vous permettre ? »*  
 >^do-lien-valeur
 
 ## Projection vers l'avenir
@@ -213,7 +217,8 @@ Association à la situation, *« Imagine que tu y es, qu'est-ce qui se passe, qu
 > *« Imagine que tu y es, qu'est-ce qui se passe, qu'est ce qui change ? »*   
 > *« Tu es arriver dans cet avenir là, on est l'été. Ressent ce qui est différent à l'intérieur de toi, scanne ton corp, tes ressentis »*   
 > *« Regarde autour de toi, qu'est qui était différent il y a 6 mois »*
-> ^do-proj-av
+
+^do-proj-av
 
 ## Vérifier l'écologie
 
@@ -233,9 +238,8 @@ Un changement peut amener 3 grandes réponses :
 
 > [!tip]  Ecologie
 >*« Pensez à toutes les conséquences de l’objectif sur vous, sur vos proches, votre travail… Est-ce qu’il y a des choses à prendre en compte ? »*  >*« Si vous atteignez cet objectif, quelles pourraient être les pires conséquences possibles ? Une fois parvenu au résultat, serez-vous satisfait à 100% du changement obtenu ? »*
->^do-ecologie
 
-
+^do-ecologie
 
 ## Etapes supplémentaires
 
@@ -287,7 +291,8 @@ Transiter ver le [[Discours pré-hypnothique]] discrètement, ==sans l'annoncer=
 
 > [!Tip]  Terminer la DO
 > *« Ce que j'aimerais maintenant, c'est que vous puissiez prendre quelques instants pour repenser à tout ce que vous m'avez dit, parce que vous savez, une fois qu'on a parler d'un objectif la plus part du temps on commence à sentir que ça travail à l'intérieur, que nos questionnements commencent à changer, que nos sensations commencent à être différentes. et je ne sais pas si vos avez remarqué que comme le simple fait d'avoir parler de tout ça, d'avoir répondu à ces questions, d'avoir cherché tout ça fait que déjà il y a une focalisation qui est un petit peu différente. »*
-> ^do-terminer
+
+^do-terminer
 
 Une DO, n'est jamais vraiment finie
 
