@@ -91,10 +91,11 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: false
+    enabled: true
     options:
-      theme: Tokyo Night
+      theme: Minimal
       mode: both
+      styleSettings: "./style-settings.json"
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/alias-redirects"
@@ -263,12 +264,13 @@ plugins:
       enableVideoEmbed: true
       enableCheckbox: false
       enableObsidianUri: true
-      enableSvgAsObject: false
+      enableSvgInlined: false
       markdownEmbeds: true
       blockWrappers: true
       foldHeadings: false
       foldLists: false
       diagramRenderer: pele
+      minimalSettings: "./minimal-settings.json"
     order: 40
 layout:
   groups:
